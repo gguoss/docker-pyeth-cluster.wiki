@@ -10,7 +10,7 @@
 
 **miner**: Same as above, but will also mine new blocks.
 
-配置参数如下：
+## 配置参数如下：
 bootstrap:
   image: localethereum/client-python
   container_name: bootstrap
